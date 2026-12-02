@@ -1,8 +1,8 @@
 class Jjenv < Formula
   desc "Extra commands for jenv (Java version manager)"
   homepage "https://github.com/jinahya/jjenv"
-  url "https://github.com/jinahya/jjenv/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "c71c76b4ba4568db2ec37490478f979fb6ed85e4b6b19a1d7b0854ede7fb7b0c"
+  url "https://github.com/jinahya/jjenv/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "11950af4b35f3892e4568531a4249724bd92820373950dc44c6ef46e8dc0ae0a"
   license "MIT"
   head "https://github.com/jinahya/jjenv.git", branch: "main"
 
