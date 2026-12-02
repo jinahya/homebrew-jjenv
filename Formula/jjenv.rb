@@ -1,8 +1,8 @@
 class Jjenv < Formula
   desc "Extra commands for jenv (Java version manager)"
   homepage "https://github.com/jinahya/jjenv"
-  url "https://github.com/jinahya/jjenv/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "948f74a196462e6cf811f0ec5242f1b25de48efc647c8d42b58ca5c7d12eac0a"
+  url "https://github.com/jinahya/jjenv/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "c71c76b4ba4568db2ec37490478f979fb6ed85e4b6b19a1d7b0854ede7fb7b0c"
   license "MIT"
   head "https://github.com/jinahya/jjenv.git", branch: "main"
 
@@ -16,7 +16,7 @@ class Jjenv < Formula
   end
 
   test do
-    assert_match "jjenv", shell_output("#{bin}/jjenv --version")
+    assert_match "jjenv #{version}", shell_output("#{bin}/jjenv --version")
     shell_output("#{bin}/jjenv commands")
   end
 end
